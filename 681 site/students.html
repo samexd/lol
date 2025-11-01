@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>681 Qrupu — Şagirdlər</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">681<span>Qrupu</span></a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Ana</a>
+        <a href="students.html" class="nav-link active">Şagirdlər</a>
+        <a href="memories.html" class="nav-link">Xatirələr</a>
+        <a href="events.html" class="nav-link">Tədbirlər</a>
+        <a href="teachers.html" class="nav-link">Müəllimlər</a>
+        <a href="contact.html" class="nav-link">Əlaqə</a>
+      </nav>
+      <button class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <h2>Şagirdlər</h2>
+        <p class="muted">Kateqoriya seçərək filtr et və ya adla axtar.</p>
+
+        <div class="controls">
+          <div class="filters" id="student-filters">
+            <!-- JS ilə kateqoriya düymələri -->
+          </div>
+          <div class="search-add">
+            <input id="student-search" type="search" placeholder="Axtar (adla)..." />
+            <input id="new-student-category" type="text" placeholder="Yeni kateqoriya əlavə et" />
+            <button id="add-category-btn" class="small">Əlavə et</button>
+          </div>
+        </div>
+
+        <div id="students-grid" class="grid cards">
+          <!-- JS ilə kartlar gələcək -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> 681 Qrupu — Bütün hüquqlar qorunur</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    menuToggle.addEventListener('click', ()=> {
+      if(mainNav.style.display === 'flex') mainNav.style.display = 'none';
+      else mainNav.style.display = 'flex';
+    });
+  </script>
+</body>
+</html>

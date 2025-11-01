@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>681 Qrupu — Ana Səhifə</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">681<span>Qrupu</span></a>
+      <nav class="main-nav">
+        <a href="index.html" class="nav-link">Ana</a>
+        <a href="students.html" class="nav-link">Şagirdlər</a>
+        <a href="memories.html" class="nav-link">Xatirələr</a>
+        <a href="events.html" class="nav-link">Tədbirlər</a>
+        <a href="teachers.html" class="nav-link">Müəllimlər</a>
+        <a href="contact.html" class="nav-link">Əlaqə</a>
+      </nav>
+      <button class="menu-toggle">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <!-- HERO -->
+    <section class="section hero">
+      <div class="container hero-inner">
+        <h1>681 Qrupu</h1>
+        <p class="lead">Universitet qrupumuzun rəsmi səhifəsi. Burada şagirdlər, xatirələr və qrup tədbirləri ilə tanış ola bilərsiniz.</p>
+        <div class="hero-ctas">
+          <a href="students.html" class="btn">Şagirdlərə bax</a>
+          <a href="memories.html" class="btn ghost">Xatirələr</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section about">
+      <div class="container">
+        <h2>Qrup Haqqında</h2>
+        <p>681 Qrupu universitetimizin ən aktiv və birlikdə fəaliyyət göstərən qrupudur. Burada təhsil, xatirələr və əyləncə bir arada mövcuddur.</p>
+        <div class="features">
+          <div class="card">
+            <h3>Şagirdlər</h3>
+            <p>Qrup üzvləri haqqında məlumatlar və kateqoriyalar.</p>
+          </div>
+          <div class="card">
+            <h3>Xatirələr</h3>
+            <p>Foto və video qalereyaları ilə qrupun fəaliyyətləri.</p>
+          </div>
+          <div class="card">
+            <h3>Tədbirlər</h3>
+            <p>Gələcək və keçmiş qrup tədbirləri və layihələr.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> 681 Qrupu — Bütün hüquqlar qorunur</p>
+      <p class="muted">Hazırlayan: 681 Qrupu | Demo sayt</p>
+    </div>
+  </footer>
+
+  <script>
+    // Aktiv link və footer ili
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const menuToggle = document.querySelector('.menu-toggle');
+    const mainNav = document.querySelector('.main-nav');
+    menuToggle.addEventListener('click', ()=> {
+      if(mainNav.style.display === 'flex') mainNav.style.display = 'none';
+      else mainNav.style.display = 'flex';
+    });
+  </script>
+</body>
+</html>
